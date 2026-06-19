@@ -53,6 +53,11 @@
 
 <br>
 
+<p align="center">
+  <a href="https://tariq-mustafa.github.io/Portfolio/" target="_blank" rel="noreferrer">
+    <img src="https://www.nicepng.com/png/full/111-1112693_portfolio-my-portfolio.png" alt="My Portfolio" width="230" height="80"/>
+  </a>
+</p>
 
 <br>
 
